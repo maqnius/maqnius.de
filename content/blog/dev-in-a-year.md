@@ -1,5 +1,5 @@
 ---
-title: What's like to be a Software Dev in a year?
+title: What's it like to be a Software Dev in a year?
 description: AI
 date: 2026-12-20
 tags: ai
