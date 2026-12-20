@@ -1,5 +1,5 @@
 export default {
-	title: "Hello",
+	title: "Hopefully my final Blog",
 	url: "https://maqnius.de/",
 	language: "en",
 	description: "",

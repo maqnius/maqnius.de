@@ -7,3 +7,6 @@ const eleventyNavigation = {
 # About
 
 I am a person that writes stuff.
+
+- [GitHub Profile](https://github.com/maqnius)
+- [Codeberg Profile](https://codeberg.org/maqnius)
