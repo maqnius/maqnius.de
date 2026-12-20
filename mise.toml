@@ -1,5 +1,5 @@
 [tools]
-node = "latest"
+node = "24"
 
 [tasks]
 compile = "npx @11ty/eleventy"
