@@ -11,6 +11,7 @@ import markdownItFootnote from "markdown-it-footnote";
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function (eleventyConfig) {
 	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItFootnote));
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.set({ linkify: true }));
 	// Drafts, see also _data/eleventyDataSchema.js
 	eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
 		if (data.draft) {
