@@ -41,5 +41,7 @@
 		"prismjs": "^1.30.0",
 		"zod": "^4.6.7"
 	},
-	"dependencies": {}
+	"dependencies": {
+		"markdown-it-footnote": "^4.2.0"
+	}
 }
