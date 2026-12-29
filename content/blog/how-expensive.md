@@ -1,7 +1,7 @@
 ---
 title: Wie verändert AI unsere Wirtschaft
 date: 2026-12-28
-tags: ai thoughts
+tags: ai, thoughts
 ---
 
 Viele Branchen sind derzeit von einem akutem Paradigmenwechsel betroffen und damit mein ich: Menschen verlieren ihre Arbeitsplätze, weil Manager darauf wetten, dass sie ohne die Mitarbeiter und mit LLMs günstiger und mehr Produkte erzeugen können, als die Konkurrenz.
